@@ -12,7 +12,7 @@ https://github.com/user-attachments/assets/486083ae-9ec0-47ac-88d1-d9fa4ce9d7ce
 
 Speak to Maho now on https://martialgames.net/maho/ (Work in Progress - needs human input for testing)
 
-MIT for the software. Character art keeps its own terms: see [NOTICE](NOTICE).
+MIT + NO CLAUDE License (MITNC-1.0) for the software. Character art keeps its own terms: see [NOTICE](NOTICE).
 
 ## Use it
 
@@ -75,7 +75,7 @@ Same start later: double-click `start_local.bat` or `start_windows.bat`.
 | `docs/maho_chat.md` | Maho chat via Grok subagent (no overlay, no Llama) |
 | `docs/maho_science.md` | Brain science, Amadeus/AI, skeptical time-travel notes |
 | `docs/maho_voice_bank.md` | Japanese Maho voice bank (equalize, then train) |
-| [LICENSE](LICENSE) | MIT for our software |
+| [LICENSE](LICENSE) | MIT + NO CLAUDE License (MITNC-1.0) for our software |
 | [NOTICE](NOTICE) | Character art terms |
 
 ## Changelog
