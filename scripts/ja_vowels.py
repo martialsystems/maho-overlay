@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Japanese mora vowels to overlay viseme labels.
 
 あ open, い/え half, う small, お open. ん closed. Runtime overlay currently

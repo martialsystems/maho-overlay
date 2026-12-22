@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Merge ja_chunks/ja_*.json into sg0_maho_en_to_ja.json and recompile."""
 
 from __future__ import annotations

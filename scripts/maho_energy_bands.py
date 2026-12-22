@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Split Maho speech clips into loud and quiet delivery banks.
 
 Equalized RMS is already matched, so the split is punch: p90 / median of

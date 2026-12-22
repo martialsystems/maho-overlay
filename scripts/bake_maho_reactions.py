@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Bake Japanese cat/head reaction WAVs from the loud Maho bank.
 
 Uses the equalized clip for the one line that is already in the bank

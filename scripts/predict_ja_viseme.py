@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Run the pooled viseme model on a normal-rate clip (Maho's line).
 
 Does not fine-tune. Does not call fit. speed_rate defaults to 1.0 (normal).

@@ -121,7 +121,7 @@ assert.match(winBat, /backend\\\.venv\\Scripts\\python\.exe/);
 
 const license = await readFile(new URL("../../LICENSE", import.meta.url), "utf8");
 const notice = await readFile(new URL("../../NOTICE", import.meta.url), "utf8");
-assert.match(license, /MIT License/);
+assert.match(license, /MIT \+ NO CLAUDE License \(MITNC-1\.0\)/);
 assert.match(license, /Martial Systems LLC/);
 assert.match(notice, /frontend\/public\/maho/);
 assert.doesNotMatch(notice, /Live2D Cubism Core/);

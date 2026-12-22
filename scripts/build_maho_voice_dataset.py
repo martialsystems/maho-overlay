@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Write the Japanese voice-bank manifest and a multi-clip reference WAV.
 
 Amadeus English artifacts came from cloning a single 10 s take. This bank

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Train one viseme classifier on the pooled slow+normal labels.
 
 No second stage. Two models are fit from scratch on the same pool (with and

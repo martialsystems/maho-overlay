@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Retrieve nearest Maho cue→reply pairs for a user query.
 
 Grok subagent context. No local LLM. No network.

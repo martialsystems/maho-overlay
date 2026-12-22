@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Label mora vowels on the slow set, copy the same sequence onto normal.
 
 Times are scaled per clip after a simple RMS trim. Labels are not

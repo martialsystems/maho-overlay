@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Paint talk visemes onto the overlay still.
 
 The raised nose lives on the rest stills (idle, eyes-closed, angry), not on

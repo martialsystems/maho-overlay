@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Script.rtf lines for the Maho Japanese voice bank.
 
 English is the user's cue sheet. Japanese is what we train on (Okabe is

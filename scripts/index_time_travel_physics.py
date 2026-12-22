@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Chunk docs/maho_science.md into retriever rows (kind=notes)."""
 
 from __future__ import annotations

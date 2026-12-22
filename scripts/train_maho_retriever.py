@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Train a TF-IDF nearest-neighbour retriever on cue→Maho pairs.
 
 This is the chat training step. It fits on CPU with a few megabytes of RAM.

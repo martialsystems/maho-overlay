@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Compile Hiyajou Maho lines from a Steins;Gate 0 .scx.txt dump.
 
 English is extracted from the local transcript pack. Japanese is joined from

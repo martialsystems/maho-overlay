@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Train a Japanese Maho speaker bank from equalized clips.
 
 Does not use a single 10 s XTTS clone (that caused Amadeus English

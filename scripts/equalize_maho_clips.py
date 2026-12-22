@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Equalize Maho clip loudness, then write 48 kHz mono 16-bit PCM.
 
 Spoken clips match the median active RMS. Ellipsis/sigh/exclaim clips are

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Fetch a pooled Japanese slow+normal speech set.
 
 Does not train sequentially. Writes wavs plus a manifest with speaker id and

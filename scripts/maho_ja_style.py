@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. MIT.
+# Copyright (c) 2026 Martial Systems LLC. MITNC-1.0.
 """Hiyajou Maho Japanese register for EN→JA script translation.
 
 Names and forbidden patterns only. Full line translations stay in gitignored
